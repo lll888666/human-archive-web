@@ -3,6 +3,18 @@
   "status": "UI review preview; public Android 1.0.3 does not include this redesign",
   "screens": [
     {
+      "asset": "assets/screens/S01-tagline.webp",
+      "screen": "home",
+      "viewport": [
+        852,
+        1846
+      ],
+      "source": "Built-in image_gen text edit of S01-mock-books-08ff3da1.png",
+      "data": "Illustrative demo portrait books; no real account or private archive",
+      "sha256": "775c28040eaa6c89d0cb4f8af55d2793bc08bce8159fd9ae79d13eaca8548e50",
+      "note": "Headline updated to 文明自有回响，家事亦有归处. Original screenshot retained under its existing path."
+    },
+    {
       "asset": "assets/screens/S01-mock-books-08ff3da1.png",
       "screen": "home",
       "viewport": [

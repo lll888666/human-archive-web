@@ -1,0 +1,43 @@
+/* Family memories: an illustrated wall in the same sunlit reading room. */
+.memory-wall-section{padding:35px 0 110px;scroll-margin-top:35px}
+.memory-wall-heading{display:flex;justify-content:space-between;align-items:flex-end;gap:40px;margin-bottom:38px}
+.memory-wall-heading h2{font-size:clamp(36px,3.7vw,56px);line-height:1.5;letter-spacing:-.025em;margin:0}
+.memory-wall-heading h2 em{color:#987554}
+.memory-wall-heading>p{font:14px/2.1 var(--sans);color:#8c7967;margin:0 0 10px;max-width:330px}
+.memory-wall-layout{display:grid;grid-template-columns:minmax(0,1.9fr) minmax(0,1fr);align-items:center;gap:clamp(30px,4.5vw,66px)}
+.memory-wall-art{margin:0;min-width:0;position:relative}
+.memory-wall-art>img{display:block;width:100%;height:auto;aspect-ratio:3/2;object-fit:contain;border-radius:160px 160px 8px 8px;box-shadow:0 18px 42px -28px #78543452}
+.memory-wall-art figcaption{display:flex;justify-content:space-between;gap:15px;margin-top:17px;font:11px/1.8 var(--serif);color:#927c62}
+.memory-wall-art figcaption>span:last-child{font:9px/2 var(--sans);color:#a18f79;white-space:nowrap}
+.memory-wall-stories{min-width:0;padding-top:12px}
+.memory-wall-label{display:flex;justify-content:space-between;font:10px var(--sans);letter-spacing:.13em;color:#8f7960;margin-bottom:15px}
+.memory-wall-label>span{font-size:20px;color:#b1906a}
+.memory-story-tabs{display:grid}
+.memory-story-tab{position:relative;width:100%;min-height:55px;display:flex;align-items:center;gap:18px;text-align:left;padding:13px 0;background:transparent;border:0;border-bottom:1px solid #c8b39455;font:18px var(--serif);color:#9c8974;transition:color .3s var(--ease),padding .3s var(--ease)}
+.memory-story-number{font:10px Georgia,serif;color:#b49b7a}
+.memory-story-arrow{margin-left:auto;color:#b1906a;opacity:0;transform:translate(-4px,4px);transition:opacity .3s,transform .3s}
+.memory-story-tab[aria-selected=true]{color:#60412d;padding-left:10px;border-bottom-color:#b1906a}
+.memory-story-tab[aria-selected=true] .memory-story-arrow{opacity:1;transform:none}
+.memory-story-tab:hover{color:#60412d}
+.memory-story-panel{position:relative;margin-top:25px;padding-top:13px;min-height:225px}
+.memory-quote-mark{position:absolute;left:0;top:-8px;font:60px Georgia,serif;line-height:1;color:#c9af8760;pointer-events:none}
+.memory-story-panel h3{position:relative;font:25px/1.65 var(--serif);color:#725239;margin:0 0 12px}
+.memory-story-panel>p{font:12px/2 var(--sans);color:#8b7967;margin:0 0 13px}
+.memory-story-panel .memory-story-question{padding-left:12px;border-left:1px solid #b1906a80;font:13px/1.9 var(--serif);color:#72583d;margin-bottom:0}
+.memory-wall-link{display:inline-flex;align-items:center;gap:28px;min-height:44px;border-bottom:1px solid #b1906a77;font:12px/1.6 var(--sans);color:#60412d;margin-top:12px}
+.memory-wall-link>span{font-size:18px;transition:transform .3s}.memory-wall-link:hover>span{transform:translate(2px,-2px)}
+.memory-wall-note{font:9px/1.8 var(--sans);color:#9b8873;margin:14px 0 0}
+.memory-wall-values{display:flex;align-items:center;justify-content:center;gap:24px;border-bottom:1px solid #c8b39440;padding:35px 0 25px;margin-top:5px;font:12px var(--serif);letter-spacing:.15em;color:#9a8266}
+.memory-wall-values i{width:3px;height:3px;border-radius:50%;background:#c0a581}
+@media(min-width:801px) and (max-width:1000px){.memory-wall-layout{grid-template-columns:minmax(0,1.35fr) minmax(0,1fr);gap:30px}.memory-wall-art>img{border-radius:100px 100px 6px 6px}.memory-wall-art figcaption{display:block}.memory-wall-art figcaption>span{display:block}.memory-story-panel{min-height:245px}.memory-story-panel h3{font-size:23px}.nav-links{gap:22px}}
+@media(max-width:800px){.memory-wall-section{padding:15px 0 75px}.memory-wall-heading{display:block;margin-bottom:28px}.memory-wall-heading h2{font-size:37px;line-height:1.6}.memory-wall-heading>p{font-size:13px;margin:17px 0 0}.memory-wall-layout{grid-template-columns:1fr;gap:28px}.memory-wall-art>img{border-radius:90px 90px 6px 6px}.memory-wall-art figcaption{font-size:10px;gap:8px}.memory-wall-art figcaption>span:last-child{font-size:8px}.memory-wall-stories{padding:0}.memory-wall-label{margin-bottom:9px}.memory-story-tabs{grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}.memory-story-tab{flex-wrap:wrap;justify-content:flex-start;gap:6px;min-height:58px;padding:12px 0;font-size:14px}.memory-story-number{font-size:8px;display:block;width:100%}.memory-story-tab[aria-selected=true]{padding-left:0}.memory-story-arrow{display:none}.memory-story-panel{min-height:0;margin-top:25px;padding-top:13px}.memory-story-panel h3{font-size:26px;line-height:1.65}.memory-story-panel>p{font-size:13px;line-height:2;max-width:48em}.memory-story-panel .memory-story-question{font-size:14px}.memory-wall-note{font-size:10px}.memory-wall-link{font-size:13px;margin-top:17px}.memory-wall-values{font-size:11px;gap:18px;padding:28px 0 22px;margin-top:10px}}
+@media(max-width:370px){.memory-wall-heading h2{font-size:33px}.memory-story-tab{font-size:13px}.memory-wall-art figcaption{display:block}.memory-wall-art figcaption>span{display:block}.memory-wall-art>img{border-radius:65px 65px 5px 5px}.memory-wall-values{gap:15px}}
+
+.memory-wall-section{--sans:'PingFang SC',system-ui,sans-serif;--ease:cubic-bezier(.22,.68,0,1);padding-top:100px;padding-bottom:90px;scroll-margin-top:85px}
+.memory-wall-section em{font-style:normal}
+.memory-wall-section .section-kicker{display:flex;align-items:center;gap:18px;font:10px/1.8 var(--sans);letter-spacing:.11em;color:#8f7960;margin-bottom:36px}
+.memory-wall-section .section-kicker>span:last-child{font-size:8px;letter-spacing:.2em;color:#a18c6d}
+.memory-wall-stories p{max-width:none}
+.memory-wall-section .memory-wall-note{margin-top:14px}
+.memory-wall-section .memory-story-panel h3{margin:0 0 12px;letter-spacing:0}
+@media(max-width:800px){.memory-wall-section{padding-top:70px;padding-bottom:65px}.memory-wall-section .section-kicker{gap:12px;font-size:9px}.memory-wall-section .section-kicker>span:last-child{font-size:7px}.memory-wall-section .memory-wall-heading h2{font-size:clamp(31px,7.4vw,37px)}}
